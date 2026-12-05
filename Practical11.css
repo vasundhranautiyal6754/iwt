@@ -1,0 +1,12 @@
+/* Create two files in the same folder: index.html and style.css.
+  File 2: style.css */
+body{
+    font-family: Arial, sans-serif;
+    background-color: lightyellow;
+}
+h1{
+    text-align: center;
+}
+p{
+    color: green;
+}
