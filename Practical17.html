@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Animation</title>
+    <style>
+        .card {
+            width: 200px;
+            padding: 20px;
+            background-color: lightblue;
+            transition: transform 0.5s;
+        }
+        .card:hover {
+            transform: scale(1.1);
+        }
+        button {
+            transition: background-color 0.5s;
+        }
+        button:hover {
+            background-color: orange;
+        }
+        h1 {
+            animation: move 2s infinite alternate;
+        }
+        @keyframes move {
+            from {
+                transform: translateX(0);
+            }
+            to {
+                transform: translateX(30px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Animation</h1>
+    <div class="card">
+        <h2>My Card</h2>
+        <p>Move the mouse over this card. </p>
+    </div>
+    <br>
+<button>Hover Me</button>
+</body>
+</html>
+
+
