@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive News</title>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <style>
+        body{
+            font-family:Arial;
+            margin:2%;
+        }
+        h1{
+            font-size:5vw;
+        }
+        .news{
+            display:flex;
+            gap:20px;
+        }
+        .box{
+            background-color:lightblue;
+            padding:2rem;
+            width:50%;
+        }
+        @media (max-width:600px){
+            .news{
+                flex-direction:column;
+            }
+            .box{
+                width:100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>College News Portal</h1>
+    <div class="news">
+        <div class="box">
+            <h2>Latest News</h2>
+            <p>College admissions are open.</p>
+        </div>
+        <div class="box">
+            <h2>Upcoming Events</h2>
+            <p>Annual sports day is coming soon.</p>
+        </div>
+    </div>
+</body>
+</html>
+
