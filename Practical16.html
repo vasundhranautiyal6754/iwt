@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pseudo Classes</title>
+    <style>
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+        a:hover {
+            color: red;
+        }
+        button:active {
+            background-color: lightgreen;
+        }
+        p:first-of-type{
+            color: blue;
+        }
+   </style>
+</head>
+<body>
+    <h1>My Webpage</h1>
+    <p>Welcome to my webpage. </p>
+    <p>This is an example of pseudo-classes. </p>
+    <a href="https://www.google.com">Visit Google</a>
+    <br><br>
+    <button>Click Me</button>
+</body>
+</html>
+
+
+
